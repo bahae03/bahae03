@@ -2,7 +2,7 @@
 
 Network and security, based in Casablanca, Morocco.
 
-I build small tools that make networks easier to check and secure. My background is in network administration (DUT) and cybersecurity (professional bachelor's degree), both from EST Béni Mellal, with 14 months of work experience at an IT equipment company in Rabat.
+I build small tools that make networks easier to check and secure. My background is in network administration (DUT) and cybersecurity (bachelor's degree, "licence"), both from EST Béni Mellal, with 14 months of work experience at an IT equipment company in Rabat.
 
 ## Featured project
 
