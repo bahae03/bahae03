@@ -1,16 +1,34 @@
-## Hi there 👋
+# Bahaeddine Ghilali
 
-<!--
-**bahae03/bahae03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Network and security, based in Casablanca, Morocco.
 
-Here are some ideas to get you started:
+I build small tools that make networks easier to check and secure. My background is in network administration (DUT) and cybersecurity (professional bachelor's degree), both from EST Béni Mellal, with 14 months of work experience at an IT equipment company in Rabat.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+**[netconfig-audit](https://github.com/bahae03/netconfig-audit)**: a Python command-line tool that finds security problems in Cisco IOS configuration files.
+
+- Runs 13 checks, including Telnet access, default SNMP communities and weak password types
+- Shows the line, the risk and a suggested fix for each problem
+- Compares two versions of a config to show what was fixed
+- Hides passwords in its reports
+
+## What I work with
+
+- **Networks:** Cisco IOS, GNS3
+- **Monitoring:** Zabbix
+- **Programming:** Python, Git, GitHub Actions
+
+I use AI tools when I code, and I say so in my projects.
+
+## What's next
+
+- Collecting configurations over SSH, in my own lab
+- Learning cloud security
+- Working towards digital forensics
+
+## Contact
+
+Open to network and security roles. I speak French and English.
+
+[LinkedIn](https://www.linkedin.com/in/bahaeddine-ghilali)
