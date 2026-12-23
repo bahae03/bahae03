@@ -4,7 +4,7 @@ Network and security, based in Morocco.
 
 I build small tools that make networks easier to check and secure. My background is in network administration (DUT) and cybersecurity (bachelor's degree, "licence"), both from EST Béni Mellal, with 14 months of work experience at an IT equipment company in Rabat.
 
-## Featured project
+## Featured projects
 
 **[netconfig-audit](https://github.com/bahae03/netconfig-audit)**: a Python command-line tool that finds security problems in Cisco IOS configuration files.
 
@@ -13,9 +13,15 @@ I build small tools that make networks easier to check and secure. My background
 - Compares two versions of a config to show what was fixed
 - Hides passwords in its reports
 
+**[secure-branch-network](https://github.com/bahae03/secure-branch-network)**: a two-site company network with an encrypted VPN, built in Cisco Packet Tracer.
+
+- Separates staff, servers, guests and management
+- Limits router logins to administrators, using SSH only
+- Audited with netconfig-audit: all 24 original problems fixed
+
 ## What I work with
 
-- **Networks:** Cisco IOS, GNS3
+- **Networks:** Cisco IOS, Packet Tracer, GNS3
 - **Monitoring:** Zabbix
 - **Programming:** Python, Git, GitHub Actions
 
